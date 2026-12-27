@@ -1,0 +1,50 @@
+node_modules/
+
+# Файлы логов
+npm-debug.log*
+yarn-error.log
+pnpm-debug.log*
+
+# Каталоги сборки
+build/
+dist/
+
+# Кэши и временные файлы
+.rncache/
+.metro/
+.eslintcache
+*.log
+*.tmp
+
+# Файлы окружения (не коммитить — секреты, ключи)
+.env
+.env.local
+.env.*.local
+
+# Артефакты бандла
+*.jsbundle
+
+# iOS / Xcode
+ios/build
+ios/DerivedData
+*.ipa
+*.xcuserstate
+project.xcworkspace
+xcuserdata
+
+# Android / Gradle / IDE
+android/build
+android/.gradle
+android/app/libs
+*.iml
+.idea
+local.properties
+
+# macOS / системные
+.DS_Store
+
+# BUCK / Fastlane
+buck-out/
+.buckd/
+fastlane/report.xml
+fastlane/screenshots
