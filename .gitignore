@@ -6,6 +6,34 @@
 .idea/
 *.iml
 
+# Node.js
+node_modules/
+
+# Logs and temporary files
+*.log
+*.tmp
+npm-debug.log*
+yarn-error.log
+pnpm-debug.log*
+.eslintcache
+
+# Environment and secrets
+.env
+.env.local
+.env.*.local
+
+# React Native / Metro
+.rncache/
+.metro/
+*.jsbundle
+
+# Build directories
+build/
+dist/
+ios/build/
+android/build/
+android/app/libs/
+
 # Gradle
 .gradle/
 **/.gradle/
@@ -25,20 +53,17 @@ local.properties
 captures/
 
 # iOS / Xcode
+ios/DerivedData/
 DerivedData/
 **/DerivedData/
 **/xcuserdata/
 *.xcuserstate
+project.xcworkspace
 iosApp/Pods/
+*.ipa
 
-# Node.js
-node_modules/
-
-# Logs
-npm-debug.log*
-yarn-error.log
-pnpm-debug.log*
-
-# Build directories
-build/
-dist/
+# BUCK / Fastlane
+buck-out/
+.buckd/
+fastlane/report.xml
+fastlane/screenshots/
