@@ -1,3 +1,4 @@
+
 # macOS
 .DS_Store
 
@@ -29,3 +30,15 @@ DerivedData/
 **/xcuserdata/
 *.xcuserstate
 iosApp/Pods/
+
+# Node.js
+node_modules/
+
+# Logs
+npm-debug.log*
+yarn-error.log
+pnpm-debug.log*
+
+# Build directories
+build/
+dist/
